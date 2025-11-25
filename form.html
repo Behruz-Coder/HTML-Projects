@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #fff;
+            font-family: Arial, sans-serif;
+        }
+
+        .form-container {
+            width: 400px;
+            margin: auto;
+            padding: 30px;
+            border: 1px solid #ccc;
+            border-radius: 15px;
+            background-color: #f9f9f9;
+            text-align: center;
+        }
+
+        .form-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .form-container label {
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .ism,
+        .familiya,
+        .email,
+        .parol,
+        .parolni-takrorlash,
+        .submit {
+            width: 100%;
+            padding: 8px;
+            border-radius: 4px;
+        }
+
+        .submit {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .submit:hover {
+            background-color: #45a049;
+        }
+
+        .submit-button {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .namesurname {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="form-container">
+        <form action="">
+
+            <h2 class="sign-up">Ro'yxatdan o'ting</h2>
+            <div class="namesurname">
+                <div class="name">
+                    <input type="text" id="ism" name="ism" class="ism" placeholder="Ismingizni kirirting:"><br><br>
+                </div>
+
+                <div class="surname">
+                    <input type="text" id="familiya" name="familiya" class="familiya"
+                        placeholder="Familiyangizni kirirting:"><br><br>
+                </div>
+            </div>
+            <div class="email1">
+                <input type="email" id="email" name="email" class="email"
+                    placeholder="Email manzilingizni kirirting:"><br><br>
+            </div>
+
+            <div class="password">
+                <input type="password" id="parol" name="parol" class="parol" placeholder="Parol yarating:"><br><br>
+            </div>
+
+            <div class="confirm-password">
+                <input type="password" id="parolni-takrorlash" name="parolni-takrorlash" class="parolni-takrorlash"
+                    placeholder="Parolni takrorlang:"><br><br>
+            </div>
+
+            <div class="submit-button">
+                <input type="submit" value="Yuborish" class="submit">
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>
